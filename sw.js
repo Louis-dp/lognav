@@ -1,6 +1,6 @@
 // Service worker : l'appli démarre TOUJOURS depuis la tablette (cache), sans attendre le réseau.
 // Les mises à jour sont récupérées en arrière-plan et servent au lancement suivant.
-const CACHE = 'logifr-v2.8.0';
+const CACHE = 'logifr-v2.9.0';
 const FILES = ['./index.html', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png',
   './points.json', './points_info.json', './classeur.json', './feuilles.json', './trajets.json', './types.json', './wmm.json'];
 // sans ces fichiers l'appli ne marche pas hors ligne : si l'un manque, la nouvelle version n'est pas installée (l'ancienne reste)

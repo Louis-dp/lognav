@@ -35,6 +35,7 @@ Log en cours, perfos, trajets perso, points ajoutés et machines restent dans la
 utiliser Exporter / Importer (onglet Données) pour les partager.
 
 ## Impression (iPad)
-Bouton « Imprimer » en haut à droite. Chaque feuille sort sur **une seule page A4**. Safari sur iPad ignore la consigne « paysage » :
-l'appli imprime donc sur une page **portrait** et y fait pivoter le log de 90° (sur papier, le log est en paysage).
-Dans la fenêtre d'impression de l'iPad, **laisser l'orientation sur « Portrait »**.
+Bouton « Imprimer » en haut à droite. L'appli fabrique elle-même un **PDF** (une feuille par page A4, vectoriel,
+fonctionne hors ligne) puis ouvre le **menu de partage** de l'iPad : choisir « Imprimer » (ou « Enregistrer dans Fichiers »,
+AirDrop…). Le PDF a sa propre taille de page : aucun réglage d'échelle ni d'orientation à faire.
+Fonctionne aussi depuis l'icône sur l'écran d'accueil. Sur ordinateur, le PDF s'ouvre dans un nouvel onglet.
