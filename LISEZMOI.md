@@ -16,13 +16,25 @@ Les perfos, centrages et cartons sont calculés par un moteur qui exécute les f
 3. Settings → Pages → Branch `main` / root → Save.
 4. Sur l'iPad : ouvrir l'adresse dans Safari → Partager → « Sur l'écran d'accueil ». Ouvrir une première fois avec du réseau ; ensuite tout fonctionne sans réseau.
 
+## Démarrage hors ligne
+L'appli démarre **toujours depuis la tablette**, sans attendre le réseau (avec ou sans réseau, même vitesse).
+Quand il y a du réseau, elle vérifie en arrière-plan si un fichier a changé sur GitHub : seuls les fichiers modifiés
+sont retéléchargés, et la nouvelle version est utilisée **au lancement suivant**.
+Le bouton « Mettre à jour la base » (Données › Points) force le téléchargement immédiat de la base de points.
+
 ## Mettre à jour les données pour toutes les tablettes
 - Base de points : `points.json`.
 - Trajets communs : `trajets.json` (mêmes colonnes que l'onglet « Trajets » de l'Excel).
 - Types d'appareils : `types.json`.
 - Abaques / formules (nouvelle version de l'Excel) : `classeur.json` et `feuilles.json` sont à régénérer depuis le nouveau fichier.
-Après une modification, changer `CACHE = 'logifr-v…'` dans `sw.js` pour forcer la mise à jour sur les tablettes.
+Les tablettes récupèrent les fichiers modifiés toutes seules (pris en compte au 2e lancement avec réseau).
+Pour une nouvelle version de l'appli (`index.html`), changer aussi `CACHE = 'logifr-v…'` dans `sw.js` : la tablette retélécharge alors tout d'un coup.
 
 ## Données saisies
 Log en cours, perfos, trajets perso, points ajoutés et machines restent dans la tablette ;
 utiliser Exporter / Importer (onglet Données) pour les partager.
+
+## Impression (iPad)
+Bouton « Imprimer » en haut à droite. Chaque feuille sort sur **une seule page A4**. Safari sur iPad ignore la consigne « paysage » :
+l'appli imprime donc sur une page **portrait** et y fait pivoter le log de 90° (sur papier, le log est en paysage).
+Dans la fenêtre d'impression de l'iPad, **laisser l'orientation sur « Portrait »**.
