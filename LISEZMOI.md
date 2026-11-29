@@ -2,9 +2,10 @@
 
 Reprise complète du fichier Excel « Log de navigation IFR » :
 - **Log 1 / Log 2 / Log 3** : feuilles Étape 1, 2 et 3 (log, dégagement, carburant, journal), log vierge. Chaque étape part de l'arrivée de la précédente et reprend le pétrole restant (+ complément d'avitaillement).
-- **Cougar** : Perfos étape 1 / 2 / 3, Centrage.
+- **Cougar** : Perfos étape 1 / 2 / 3 calculées avec le moteur de l'appli **Grizzlys** (abaques du PMV 332M1 édition du 17/07/2025, carton escadrille), pour le départ, l'arrivée et le dégagement de chaque étape. Masse et carburant repris du log ; toucher une valeur ouvre l'abaque avec le cheminement. Les cartons IFR Cougar utilisent ces valeurs.
 - **Fennec** : Perfo étape 1 / 2 / 3 (abaques).
-- **Cartons** : Carton Perfo IFR 1 / 2 / 3.
+- **Cartons** : Carton Perfo IFR 1 / 2 / 3. Étape en Cougar : carton « PERFORMANCES IFR COUGAR » (modèle escadrille) calculé avec le moteur Grizzlys (mono DES 10 ft, Vz à Vy N et N-1 avec pente, V1 / DAA, VSD, altitude de rétablissement N-1 : +50 ft/min exploitant après les pénalités des optionnels, soit 100 ft/min lus sur l'abaque avec les sponsons). Étape en Fennec : carton Excel d'origine. Sur les deux cartons : accessibilité et compatibilités sont des cases oui / non (un appui OUI, deux NON, trois vide) ; les cases grises et les minima imprimés (+1500m, +400ft, J/N, +200ft) ne sont pas modifiables, avec une zone pour écrire devant (minima de la procédure) ; ces réponses sont communes aux deux cartons.
+- Un appareil par étape : si le log d'une étape est en Cougar, les perfos Fennec de cette étape ne calculent rien, et inversement.
 - **Données** : trajets (enregistrés depuis chaque log, rechargeables dans le Log 1, 2 ou 3), base de points, machines et masses, réglages. Bouton « Nouveau vol » dans chaque log pour tout vider.
 
 Les perfos, centrages et cartons sont calculés par un moteur qui exécute les formules d'origine du classeur
@@ -21,6 +22,11 @@ L'appli démarre **toujours depuis la tablette**, sans attendre le réseau (avec
 Quand il y a du réseau, elle vérifie en arrière-plan si un fichier a changé sur GitHub : seuls les fichiers modifiés
 sont retéléchargés, et la nouvelle version est utilisée **au lancement suivant**.
 Le bouton « Mettre à jour la base » (Données › Points) force le téléchargement immédiat de la base de points.
+
+## Perfos Cougar (moteur Grizzlys)
+Le moteur de calcul est **copié** de l'appli Grizzlys (dossier `Perfos-main`, version de cache `perfos-cougar-28`) : blocs de script marqués
+« Moteur de performances Cougar repris tel quel » dans `index.html`, et images du dossier `abaques/` (à envoyer aussi sur GitHub).
+Si Grizzlys évolue (nouvelle édition du PMV, correction d'une courbe), il faut recopier ces blocs et ces images dans le log.
 
 ## Mettre à jour les données pour toutes les tablettes
 - Base de points : `points.json`.
