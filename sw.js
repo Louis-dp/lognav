@@ -1,6 +1,6 @@
 // Service worker : l'appli démarre TOUJOURS depuis la tablette (cache), sans attendre le réseau.
 // Les mises à jour sont récupérées en arrière-plan et servent au lancement suivant.
-const CACHE = 'logifr-v3.1.11';
+const CACHE = 'logifr-v3.1.13';
 // abaques du PMV 332M1 (perfos Cougar, moteur Grizzlys) : images consultables en touchant une valeur
 const ABAQUES = ['h5','f7','f8','f9','o10','o11','o12','v14','v16','c1','c2','k1','k2','k3','s2','s3','s4','s6','s7','s8a','s8b','s9','s15'];
 const FILES = ['./index.html', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png',
